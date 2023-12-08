@@ -10,15 +10,6 @@ Welcome to the official Breadocalypse Wiki! This wiki serves as the central hub 
 * [[Customization]] - Personalize your experience with custom skins and guns.
 * [[Development]] - If you're into the development side, find information about the game's code and contribute to its growth.
 
-== Community ==
-
-* [Discord Server](#) - Join our Discord community for real-time discussions, announcements, and more!
-* [GitHub Repository](https://github.com/your-username/Breadocalypse) - Contribute to the development, report issues, and engage with the project on GitHub.
-
-== Latest Updates ==
-
-Stay tuned for the latest updates, patch notes, and announcements in the [News](News) section.
-
 == Getting Started ==
 
 If you're new to Breadocalypse, check out our [Getting Started Guide](Getting-Started) to dive into the doughy adventure.
