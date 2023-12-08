@@ -1,17 +1,3 @@
 = Welcome to the Breadocalypse Wiki =
 
-Welcome to the official Breadocalypse Wiki! This wiki serves as the central hub for all information related to the game. Whether you're a player, developer, or just a curious soul, you'll find useful resources and details about Breadocalypse here.
-
-== Sections ==
-
-* [[Gameplay Guide]] - Learn the basics of gameplay, controls, and strategies.
-* [[Characters]] - Explore the diverse cast of characters, including bread.
-* [[Weapons]] - Discover the various weapons at your disposal in the battle against bread.
-* [[Customization]] - Personalize your experience with custom skins and guns.
-* [[Development]] - If you're into the development side, find information about the game's code and contribute to its growth.
-
-== Getting Started ==
-
-If you're new to Breadocalypse, check out our [Getting Started Guide](Getting-Started) to dive into the doughy adventure.
-
-Feel free to contribute to the wiki and help make it a comprehensive resource for the Breadocalypse community!
+Welcome to the official Breadocalypse Wiki! At the moment, we dont hhave anything prepared.
