@@ -101,6 +101,8 @@ Appearance:
 
 ***
 # Bosses
+In addition to the various types of bread players will encounter throughout the game, there are also formidable bosses that will test the skills of the players to the limit. These bosses are larger, stronger, and come with a unique set of abilities that make them even more challenging to defeat.
+
 ## Helibread
 
 Base Health: 1000
