@@ -1,4 +1,4 @@
-Bread is the main antagonist of the game. Their purpose is to kill the player with whatever abilities they have.
+Bread serves as the primary antagonist in the game, relentlessly pursuing the player with its array of abilities and variations. Each type of bread poses a distinct threat, challenging players to adapt their strategies accordingly in their quest to survive the onslaught of doughy adversaries.
 
 ## Bread
 
@@ -65,6 +65,39 @@ Appearance:
 - Looks exactly like the bread Twemoji
 - Has a little shield
 Note: Numbers mentioned are divided by 3. They divide damage received by 3.
+
+## B̵̜̝͖̲̤̮r̴͓̝͎̤̳e̷͖̰͈͉̝̝̻a̸̳̟̭͓̤d̴̦̤̱
+
+Base Health: 15
+Abilities:
+- Health Scaling: The character starts with 1 HP more for every 200 points.
+- Tackle: Deals damage when they hit their opponents. Also takes knockback.
+- O̸͓̥̤v̶̭̲͓̦͖e̸̟͙̱̭r̶̭͇c̴͖͎͙̜̬l̷͓̦͚o̸͔c̴̦̩͓̳̭̮k̴͓e̸̼͓d̸̦̠:̴̺͎̺̰̙̼ ̷̟̟̱̝T̷̞̭h̵͓̞̙̟̥̣e̶̯̤͈͚̗ ̴̦̪c̶͔͔͔͈̗̰̤h̸͕̦̼̰͓̬a̷͙͉͍̲̯r̵͎̹a̷̼̹̼͈c̸̫t̶̯̩e̴̗͓̗r̸ ̵̖͓̻m̶͓̥̥̬͕o̷̫̞͓v̶̭̯e̴̤s̷̥̖͙͎̞ ̴̣̬̼a̶̝̤̩ț̶̜̩̱̱ ̵̞̦2̸̥̹x̸̞̼̖̳̠̟ ̶͙͚t̸̪͈̯i̷̗̪͕̮m̵̥̱̼e̴͙̭̙̝̤s̷̩̺̩̞̼p̶̤̠̗̜e̵̤͓͕̹̲̰e̸̤d̷͔͎.
+Appearance:
+- Looks exactly like the bread Twemoji
+- Looks a little glitchy
+
+## Plane Bread
+
+Base Health: 15
+Abilities:
+- Health Scaling: The character starts with 1 HP more for every 200 points.
+- Tackle: Deals damage when they hit their opponents. Also takes knockback.
+- Minecraftelytraslowfallingcombo: This character glides slowly.
+Appearance:
+- Looks exactly like the bread Twemoji
+- Has little wings
+
+## Ice Bread
+
+Base Health: 15
+Abilities:
+- Health Scaling: The character starts with 1 HP more for every 200 points.
+- Tackle: Deals damage when they hit their opponents. Also takes knockback.
+- Cant stop movin': This character has insane friction.
+Appearance:
+- Looks exactly like the bread Twemoji
+- Is cyan
 
 ***
 # Bosses
