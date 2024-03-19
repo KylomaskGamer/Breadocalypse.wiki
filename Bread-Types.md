@@ -1,3 +1,5 @@
+Bread is the main antagonist of the game. Their purpose is to kill the player with whatever abilities they have.
+
 ## Bread
 
 Base Health: 15
