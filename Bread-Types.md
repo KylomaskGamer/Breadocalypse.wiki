@@ -79,12 +79,54 @@ Appearance:
 - Looks exactly like the bread Twemoji
 - Has a little propeller spinning
 
-## Thunderbread aka Electric Bread
+## Thunderbread / Electric Bread
 
 Base Health: 5000
 Abilities:
 - Tackle: Deals a damage when they hit their opponents. Also takes knockback.
-- Shockball: Summons shockballs that dea
+- Shockball: Summons shockballs at random intervals that deals damage once. 
+- Thunderbolt: Throws thunderbolts at random intervals.
+- COME BACK HERE: Teleports forward at random intervals.
 Appearance:
 - Looks exactly like the bread Twemoji
 - Has a little propeller spinning
+
+## Longsword Bread / Katana Bread
+
+Base Health: 9000
+Abilities:
+- Tackle: Deals a damage when they hit their opponents. Also takes knockback.
+- Swing: Swings its sword, causing a slice wave to appear. Deflected by bullets.
+- Sword Jump: Swings it sword on the ground, causing the physics to mess up and throw the character really high.
+Appearance:
+- Looks exactly like the bread Twemoji
+- Has a longsword
+
+## Large Sludge Bread
+
+Base Health: 750% Size
+Abilities:
+- Tackle: Deals a damage when they hit their opponents. Also takes knockback.
+- Split: 1 in 25 chance the boss splits in half, each increasing their size by 10%.
+- Overdivide: The boss can take EXACTLY 5% size damage on hit.
+Appearance:
+- Looks exactly like the bread Twemoji
+- Is green and slimy
+Note: Split is inactive if the character is less than 31% size.
+2nd Note: All instances of the character must be removed in order to be considered dead.
+
+# Wizard Bread / ABRACADABRA
+
+Base Health: 20000 / 30000
+
+Abilities:
+- Tackle: Deals a damage when they hit their opponents. Also takes knockback.
+- Arcane Bullet: Throws bullets at random intervals.
+- Arcane Laser: Summons lasers around the player at random intervals.
+- Double Hearted: This character has 2 phases.
+- Arcane Laser IV: Summons lasers in a circle and that spins. Only in phase 2.
+- COME BACK HERE: Teleports forward when it is far away from the opponent.
+Appearance:
+- Looks exactly like the bread Twemoji
+- Has a wand on the first phase
+- Is a pink diamond instead on the 2nd phase
