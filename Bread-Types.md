@@ -148,7 +148,7 @@ Appearance:
 Note: Split is inactive if the character is less than 31% size.
 2nd Note: All instances of the character must be removed in order to be considered dead.
 
-# Wizard Bread / ABRACADABRA
+## Wizard Bread / ABRACADABRA
 
 Base Health: 20000 / 30000
 
