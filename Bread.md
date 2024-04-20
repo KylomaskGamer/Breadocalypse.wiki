@@ -11,6 +11,9 @@ Abilities:
 Appearance:
 - Looks exactly like the bread Twemoji
 
+Cameos:
+- [KylomaskGamer: May I interrupt your scrolling with dancing bread #animation](https://www.youtube.com/watch?v=Z8UIs45rX48)
+
 ## Jumpy Bread
 
 Base Health: 15
