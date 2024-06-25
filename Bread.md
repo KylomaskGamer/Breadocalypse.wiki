@@ -264,7 +264,7 @@ Abilities:
 - [1] Protective Shield Crystals: Summons 4 Shield Stones, immunizing the boss from all damage. All crystals have 20,000 HP.
 - **NOT DECIDED BETWEEN:**
   - Closed for the night: The shop is not accessible.
-  - Burning Frames: Entering the shop no longer pauses the game.
+  - Unfreeze the clock: Entering the shop no longer pauses the game.
 - Bullet Storm: Shoots bullets, and explodes into a small burst. Bullets affected by the burst explode as well.
 - Bullet Laser: Shoots a LASER OF BULLETS that deals near-massive damage.
 - Time Tickin': The player has 5 minutes / 3 minutes to defeat the boss.
