@@ -186,14 +186,61 @@ Note: Split is inactive if the character is less than 31% size.
 Base Health: 20000 / 30000
 
 Abilities:
-- Tackle: Deals a damage when they hit their opponents. Also takes knockback.
+- [1] Tackle: Deals a damage when they hit their opponents. Also takes knockback.
 - Arcane Bullet: Throws bullets at random intervals.
 - Arcane Laser: Summons lasers around the player at random intervals.
 - Double Hearted: This character has 2 phases.
-- Arcane Laser IV: Summons lasers in a circle and that spins. Only in phase 2.
+- [2] Arcane Laser IV: Summons lasers in a circle and that spins.
 - COME BACK HERE: Teleports forward when it is far away from the opponent.
 
 Appearance:
+- [1] Looks exactly like the bread Twemoji
+- [1] Has a wand on the first phase
+- [2] Is a pink diamond
+
+Note: We will excessively use [X] where X is the phase for phased bosses throughout the wiki.
+
+## Fire Bread
+
+Base Health: 55000
+
+Abilities:
+- Tackle: Deals a damage when they hit their opponents. Also takes knockback.
+- Speed Mimic: This boss' speed is nearly the same as you, but it's capped at 1.5x instead of your 2x and has a final multiplyer of 2.5x.
+- Fireball Barrage: Shoots fireballs which bounces on the ground at short intervals.
+
+Appearance:
 - Looks exactly like the bread Twemoji
-- Has a wand on the first phase
-- Is a pink diamond instead on the 2nd phase
+- Is orange and red (well, pastel)
+
+Note: Stack up on speed during intermission. You can simply run from there, unless you want to initiate a physical battle.
+
+# Planned Bosses
+
+These bosses are planned, but not on the game yet.
+
+## Vegan Bread
+
+Base Health: ???
+
+Abilities:
+- Tackle: Deals a damage when they hit their opponents. Also takes knockback.
+- Tri-Hearted: This boss has a whopping 3 PHASES!
+- [1] Pitchfork: The boss wields a pitchfork.
+  - Swing: Swings the pitchfork on contact, dealing a medium amount of damage.
+  - Fling: Defying the laws of physics, the pitchfork is used as a jumping rope and retracting the weapon to the boss.
+- [2] Plants: The boss uses their crops as weapons.
+  - Veggie Volley: Launches a rapid barrage of assorted veggies, each with unique effects like slowing or poisoning opponents
+    - Carrot: On direct hit, blurs the entire screen for 5 seconds.
+  - ???
+  - ???
+- [3] T R E E: The boss wields an entire tree.
+  - Swing: Swings the pitchfork on contact, dealing a HUGE amount of damage.
+  - Overranged: Compared to the pitchfork, the initiation requirement for Swing is a higher range.
+  - Fling: Defying the laws of physics, the T R E E is used as a jumping rope and retracting the weapon to the boss.
+
+Appearance:
+- Looks exactly like the bread Twemoji
+- Has a straw hat
+
+Note: [EAT!!! YOUR!!!! VEGETABLEEEEEEEEEES!!!!!!!!!!!!](https://youtu.be/umvEPb_zWYQ)
