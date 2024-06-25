@@ -230,17 +230,51 @@ Abilities:
   - Swing: Swings the pitchfork on contact, dealing a medium amount of damage.
   - Fling: Defying the laws of physics, the pitchfork is used as a jumping rope and retracting the weapon to the boss.
 - [2] Plants: The boss uses their crops as weapons.
-  - Veggie Volley: Launches a rapid barrage of assorted veggies, each with unique effects like slowing or poisoning opponents
-    - Carrot: On direct hit, blurs the entire screen for 5 seconds.
-  - ???
-  - ???
+  - Veggie Volley: Launches a rapid barrage of assorted veggies, each with unique effects.
+    - Carrot: On direct hit, blurs the entire screen for 2 seconds.
+    - Tomato: Causes the player to lose health over time for 3s.
+    - Eggplant: Slows down the movement speed of the player for 2 seconds.
+    - Chili Pepper: Inflicts a temporary fiery aura on players, causing them to take additional damage from attacks for a 4 seconds.
+    - Cabbage: Creates a small area effect that briefly slows down the speed of the player.
 - [3] T R E E: The boss wields an entire tree.
   - Swing: Swings the pitchfork on contact, dealing a HUGE amount of damage.
   - Overranged: Compared to the pitchfork, the initiation requirement for Swing is a higher range.
   - Fling: Defying the laws of physics, the T R E E is used as a jumping rope and retracting the weapon to the boss.
+  - Veggie Volley: Launches a mid-rapid barrage of veggies, each with unique effects.
+    - Carrot: On direct hit, blurs the entire screen for 2 seconds.
+    - Tomato: Causes the player to lose health over time for 3s.
+    - Eggplant: Slows down the movement speed of the player for 2 seconds.
+    - Chili Pepper: Inflicts a temporary fiery aura on players, causing them to take additional damage from attacks for a 4 seconds.
+    - Cabbage: Creates a small area effect that briefly slows down the speed of the player.
 
 Appearance:
 - Looks exactly like the bread Twemoji
 - Has a straw hat
 
 Note: [EAT!!! YOUR!!!! VEGETABLEEEEEEEEEES!!!!!!!!!!!!](https://youtu.be/umvEPb_zWYQ)
+2nd note: I apologize to those who believe TOMATO is a FRUIT, not a VEGETABLE. In this game, however, we're all about the veggie power! (Your understanding is appreciated.)
+
+# Planned Bosses
+
+These bosses are planned, but not on the game yet.
+
+## DJ Bread
+
+Base Health: ???
+
+Abilities:
+- [2] Tackle: Deals a damage when they hit their opponents. Also takes knockback.
+- Dual-Hearted: This boss has 2 phases.
+- [1] Protective Shield Crystals: Summons 4 Shield Stones, immunizing the boss from all damage. All crystals have 20,000 HP.
+- **NOT DECIDED BETWEEN:**
+  - Closed for the night: The shop is not accessible.
+  - Burning Frames: Entering the shop no longer pauses the game.
+- Bullet Storm: Shoots bullets, and explodes into a small burst. Bullets affected by the burst explode as well.
+- Bullet Laser: Shoots a LASER OF BULLETS that deals near-massive damage.
+- Time Tickin': The player has 5 minutes / 3 minutes to defeat the boss.
+- [2] Well we gotta make the boss be stronger in its second phase right: The boss deals 1.5x damage on ALL ATTACKS
+Appearance:
+- Looks exactly like the bread Twemoji
+- Has gamer headphones
+- [1] Has a boombox
+- [2] Has a turntable
