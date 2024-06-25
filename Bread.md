@@ -254,10 +254,6 @@ Appearance:
 Note: [EAT!!! YOUR!!!! VEGETABLEEEEEEEEEES!!!!!!!!!!!!](https://youtu.be/umvEPb_zWYQ)
 2nd note: I apologize to those who believe TOMATO is a FRUIT, not a VEGETABLE. In this game, however, we're all about the veggie power! (Your understanding is appreciated.)
 
-# Planned Bosses
-
-These bosses are planned, but not on the game yet.
-
 ## DJ Bread
 
 Base Health: ???
