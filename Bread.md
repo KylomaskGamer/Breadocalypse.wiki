@@ -183,7 +183,7 @@ Note: Split is inactive if the character is less than 31% size.
 
 ## Wizard Bread / ABRACADABRA
 
-Base Health: 20000 / 30000
+Base Health: 20000 / 30000 (50000 total)
 
 Abilities:
 - [1] Tackle: Deals a damage when they hit their opponents. Also takes knockback.
@@ -221,7 +221,7 @@ These bosses are planned, but not on the game yet.
 
 ## Vegan Bread
 
-Base Health: ???
+Base Health: 20000 / 30000 / 40000 (90000 total)
 
 Abilities:
 - Tackle: Deals a damage when they hit their opponents. Also takes knockback.
@@ -261,16 +261,50 @@ Base Health: ???
 Abilities:
 - [2] Tackle: Deals a damage when they hit their opponents. Also takes knockback.
 - Dual-Hearted: This boss has 2 phases.
-- [1] Protective Shield Crystals: Summons 4 Shield Stones, immunizing the boss from all damage. All crystals have 20,000 HP.
-- **NOT DECIDED BETWEEN:**
-  - Closed for the night: The shop is not accessible.
-  - Unfreeze the clock: Entering the shop no longer pauses the game.
+- [1] Protective Shield Crystals: Summons 4 Shield Crystals, immunizing the boss from all damage. All crystals have 20,000 HP.
+- Unfreeze the clock: Entering the shop does not pause the game while the current boss is alive.
 - Bullet Storm: Shoots bullets, and explodes into a small burst. Bullets affected by the burst explode as well.
 - Bullet Laser: Shoots a LASER OF BULLETS that deals near-massive damage.
 - Time Tickin': The player has 5 minutes / 3 minutes to defeat the boss.
-- [2] Well we gotta make the boss be stronger in its second phase right: The boss deals 1.5x damage on ALL ATTACKS
+- [2] Well we gotta make the boss be stronger in its second phase right: The boss deals 1.5x damage on ALL ATTACKS.
+
 Appearance:
 - Looks exactly like the bread Twemoji
 - Has gamer headphones
 - [1] Has a boombox
 - [2] Has a turntable
+
+## Rocket Bread
+
+Base Health: 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 3 / 1 (31 total)
+
+Abilities:
+- Nullification: All damage recieved are zerothed*.
+- Flyyyyyyy: This boss flies all the time.
+- Twenty Hearted: This boss has 20 phases, with a 3s cooldown between each phase.
+- cursor [1]: 1 cursor appears, charges in 2s
+- cursor [2]: 2 cursors appear, charges in 2s
+- cursor [3]: 3 cursors appear, charges in 2s
+- cursor [4]: 4 cursors appear, charges in 2s
+- cursor [5]: 5 cursors appear, charges in 2s
+- cursor [6]: 6 cursors appear, charges in 2s
+- cursor [7]: 7 cursors appear, charges in 2s
+cursor [8]: 8 cursors appear, charges in 2s
+cursor [9]: 9 cursors appear, charges in 2s
+cursor [10]: 10 cursors appear, charges in 2s
+cursor [11]: 11 cursors appear, charges in 2s
+cursor [12]: 12 cursors appear, charges in 2s
+cursor [13]: 13 cursors appear, charges in 2s
+cursor [14]: 14 cursors appear, charges in 2s
+cursor [15]: 15 cursors appear, charges in 2s
+cursor [16]: 16 cursors appear, charges in 2s
+cursor [17]: 17 cursors appear, charges in 2s
+cursor [18]: 18 cursors appear, charges in 2s
+cursor [19]: 19 cursors appear, charges in 2s
+cursor [20]: 20 cursors appear, charges in 2s
+
+Appearance:
+- Looks exactly like the bread Twemoji
+- Is in a rocketship
+
+Note: Zerothed means to the 0th power. According to math laws, anything to the power of 0 is 1.
