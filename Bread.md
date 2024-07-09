@@ -282,26 +282,28 @@ Abilities:
 - Nullification: All damage recieved are zerothed*.
 - Flyyyyyyy: This boss flies all the time.
 - Twenty Hearted: This boss has 20 phases, with a 3s cooldown between each phase.
-- cursor [1]: 1 cursor appears, charges in 2s
-- cursor [2]: 2 cursors appear, charges in 2s
-- cursor [3]: 3 cursors appear, charges in 2s
-- cursor [4]: 4 cursors appear, charges in 2s
-- cursor [5]: 5 cursors appear, charges in 2s
-- cursor [6]: 6 cursors appear, charges in 2s
-- cursor [7]: 7 cursors appear, charges in 2s
-cursor [8]: 8 cursors appear, charges in 2s
-cursor [9]: 9 cursors appear, charges in 2s
-cursor [10]: 10 cursors appear, charges in 2s
-cursor [11]: 11 cursors appear, charges in 2s
-cursor [12]: 12 cursors appear, charges in 2s
-cursor [13]: 13 cursors appear, charges in 2s
-cursor [14]: 14 cursors appear, charges in 2s
-cursor [15]: 15 cursors appear, charges in 2s
-cursor [16]: 16 cursors appear, charges in 2s
-cursor [17]: 17 cursors appear, charges in 2s
-cursor [18]: 18 cursors appear, charges in 2s
-cursor [19]: 19 cursors appear, charges in 2s
-cursor [20]: 20 cursors appear, charges in 2s
+- [1-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [2-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [3-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [4-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [5-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [6-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [7-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [8-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [9-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [10-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [11-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [12-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [13-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [14-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [15-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [16-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [17-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [18-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [19-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+- [20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
+(The cursors stack, so 10 cursors are in the stage when in phase 10)
+- [21] Do the funny: All 20 cursors get hacked by GODILA and form a classic meme. GODILA asks you to say the next line for GODILA to be able to kill the boss. When failed, returns to phase 15.
 
 Appearance:
 - Looks exactly like the bread Twemoji
