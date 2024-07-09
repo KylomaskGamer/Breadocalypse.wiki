@@ -1,5 +1,8 @@
 Bread serves as the primary antagonist in the game, relentlessly pursuing the player with its array of abilities and variations. Each type of bread poses a distinct threat, challenging players to adapt their strategies accordingly in their quest to survive the onslaught of doughy adversaries.
 
+> [!NOTE]
+> None of the provided names are canon, except for Bread.
+
 ## Bread
 
 Base Health: 15
@@ -13,6 +16,7 @@ Appearance:
 
 Cameos:
 - [KylomaskGamer: May I interrupt your scrolling with dancing bread #animation](https://www.youtube.com/watch?v=Z8UIs45rX48)
+- [KylomaskGamer: The bread dances again!! #animation](https://www.youtube.com/watch?v=fV8N92vGmZk)
 
 ## Jumpy Bread
 
@@ -302,7 +306,7 @@ Abilities:
 - [18-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
 - [19-20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
 - [20] Cursor: A cursor appears, which can delete anything when charged (2s to charge).
-(The cursors stack, so 10 cursors are in the stage when in phase 10)
+- (The cursors stack, so 10 cursors are in the stage when in phase 10)
 - [21] Do the funny: All 20 cursors get hacked by GODILA and form a classic meme. GODILA asks you to say the next line for GODILA to be able to kill the boss. When failed, returns to phase 15.
 
 Appearance:
